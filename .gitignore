@@ -1,0 +1,43 @@
+# OS files
+.DS_Store
+*.log
+
+# Node modules
+node_modules/
+npm-debug.*
+yarn-error.*
+
+# Expo / React Native
+.expo/
+dist/
+web-build/
+
+# NO android/ or ios/ exclusion - we want these committed!
+# This ensures consistent builds across environments
+
+# Environment variables
+.env
+.env.local
+
+# Build outputs
+*.apk
+*.ipa
+*.aab
+build/
+
+# Keystores (keep these secure)
+*.jks
+*.keystore
+secrets/
+keys/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+*.swp
+
+# Temp files
+*.tmp
+*.temp
+*.bak
